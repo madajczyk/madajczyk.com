@@ -100,7 +100,7 @@ The qubit requirements are shrinking. The hardware is catching up. The window fo
 
 The gap between what governments are saying (NIST on quantum, NSA on AI) and what organizations need to know (quantum + AI together) is yours to bridge. Start with the hard question: what data needs to stay secret after 2030, and does your current crypto protect it?
 
-The data being collected now can become be the vulnerability of 2030. Planning can determine whether you're ready then.
+The data being collected now can become the vulnerability of 2030. Planning can determine whether you're ready then.
 
 [gidney-schmieg]: https://security.googleblog.com/2025/05/tracking-cost-of-quantum-factori.html
 [iceberg-ldpc]: https://github.com/iceberg-quantum/pinnacle
